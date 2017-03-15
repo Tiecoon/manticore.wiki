@@ -2,7 +2,7 @@ Welcome to the manticore wiki!
 
 # Reversing and Exploitation Challenges
 
-If you're looking to get some experience with Manticore, review some of the writeups below and try one that has not yet been solved with it.
+If you're looking to get some experience with Manticore, review the writeups below then try one that has not yet been solved.
 
 | Challenge | Origin | Solver |
 | --------- | ------ | ------ |
