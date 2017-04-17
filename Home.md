@@ -8,6 +8,6 @@ HTML API docs here temporarily: https://www.dropbox.com/s/c36bofty0r2t4bz/mantic
 
 If you're looking to get some experience with Manticore, try solving one of the challenges below.
 
-| Challenge | Origin |
-| --------- | ------ |
-| [multiple-styles](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles) | UIUC Class |
+| Challenge | Origin | Example Solve |
+| --------- | ------ | ------------- |
+| [multiple-styles](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles) | UIUC Class | https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10 |
