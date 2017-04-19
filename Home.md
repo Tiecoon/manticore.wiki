@@ -22,3 +22,7 @@ Not exactly. The [Trail of Bits CRS](https://blog.trailofbits.com/2015/07/15/how
 Manticore is designed so an expert user can guide it, and therefore supports flexible APIs that help its users achieve specific goals. Manticore also supports more architectures and binary file formats.
 
 FrankenPSE was designed to tightly integrate with the Trail of Bits CRS. This includes sharing the same program snapshot representation as the [GRR fuzzer](https://github.com/trailofbits/grr). FrankenPSE is also x86-only and uses [microx](https://github.com/trailofbits/microx), a lightweight, single-instruction x86 instruction JIT executor.
+
+### Why do you require pip 7.1.0?
+
+We need to use the `--no-binary` flag to workaround a [known issue](https://github.com/aquynh/capstone/issues/445) in Capstone, and that feature is only available in pip 7.1.0 or higher. You may be able to use a lower version of pip by using the `--no-use-wheel` flag instead.
