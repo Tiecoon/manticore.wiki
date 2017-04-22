@@ -1,13 +1,17 @@
 Welcome to the manticore wiki!
 
+## Documentation
+
 * [Learn about Manticore basics](http://slides.com/jpsmith/let-s-learn-some-manticore)
 * [View the HTML API docs](https://www.dropbox.com/s/c36bofty0r2t4bz/manticore-html-docs.zip?dl=0) (temporary location)
 
-## Reversing and Exploitation Challenges
+## Examples
 
-| Challenge | Example Solve | Origin |
-| --------- | ------ | ------------- |
-| [multiple-styles](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles) | [Writeup](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10) |  UIUC Class |
+Explore the `examples` directory to see how we use Manticore and find a few dozen sample programs you can run it on. For example, the [introduce_symbolic_bytes.py](/examples/script/introduce_symbolic_bytes.py) script demonstrates the taint analysis features of Manticore. 
+
+In particular, writing a solver for the [multiple-styles](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles) binary will teach you a lot about the features of Manticore. We recommend reviewing a multiple-styles writeup that solves it with both [symbolic execution](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-2multiple_styles_symbolic_solve-py) and [binary instrumentation](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-1multiple_styles_concrete_solve-py).
+
+We love when our users contribute new examples of their own. Please consider making a PR or simply letting our development team know if you've made one. We're happy to offer bounties from stickers to mugs to cash for them.
 
 ## FAQ
 
