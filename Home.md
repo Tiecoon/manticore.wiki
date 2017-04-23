@@ -44,13 +44,3 @@ ImportError: ERROR: fail to load the dynamic library.
 ```
 
 You got caught by a [known issue](https://github.com/aquynh/capstone/issues/445) in capstone. Try reinstalling capstone with the --no-binary flag.
-
-### "Running setup.py install for Manticore ... error"
-
-You got an error installing Manticore with pip. It may have given you an error like this one:
-
-```
-Command "/root/.virtualenvs/manticore/bin/python -u -c "import setuptools, tokenize;__file__='/tmp/pip-YEEmdY-build/setup.py';f=getattr(tokenize, 'open', open)(__file__);code=f.read().replace('\r\n', '\n');f.close();exec(compile(code, __file__, 'exec'))" install --record /tmp/pip-6t6cfO-record/install-record.txt --single-version-externally-managed --compile --install-headers /root/.virtualenvs/manticore/include/site/python2.7/Manticore" failed with error code -9 in /tmp/pip-YEEmdY-build/
-```
-
-Upgrade `pip` and run it again. ¯\_(ツ)_/¯
