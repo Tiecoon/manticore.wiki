@@ -39,4 +39,4 @@ You got an error installing Manticore with pip. It may have given you an error l
 Command "/root/.virtualenvs/manticore/bin/python -u -c "import setuptools, tokenize;__file__='/tmp/pip-YEEmdY-build/setup.py';f=getattr(tokenize, 'open', open)(__file__);code=f.read().replace('\r\n', '\n');f.close();exec(compile(code, __file__, 'exec'))" install --record /tmp/pip-6t6cfO-record/install-record.txt --single-version-externally-managed --compile --install-headers /root/.virtualenvs/manticore/include/site/python2.7/Manticore" failed with error code -9 in /tmp/pip-YEEmdY-build/
 ```
 
-Try upgrading `pip` and running it again. ¯\_(ツ)_/¯
+Upgrade `pip` and run it again. ¯\_(ツ)_/¯
