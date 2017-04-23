@@ -11,7 +11,7 @@ Explore the [examples](https://github.com/trailofbits/manticore/tree/master/exam
 
 Writing a solver for the [multiple-styles](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles) binary will teach you a lot about the features of Manticore. We recommend reviewing a writeup for it that uses both [symbolic execution](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-2multiple_styles_symbolic_solve-py) and [binary instrumentation](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-1multiple_styles_concrete_solve-py).
 
-We love when our users contribute new examples of their own. Please consider making a PR or simply letting our development team know if you write one. We're happy to offer bounties from stickers to [mugs](https://twitter.com/trailofbits/status/849988694526365698) to [cash](https://www.bountysource.com/teams/trailofbits) for them.
+We love when our users contribute new examples of their own. Please consider making a PR or simply [letting our development team know](https://empireslacking.herokuapp.com) if you write one. We're happy to offer bounties from stickers to [mugs](https://twitter.com/trailofbits/status/849988694526365698) to [cash](https://www.bountysource.com/teams/trailofbits) for them.
 
 ## FAQ
 
