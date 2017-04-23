@@ -7,11 +7,11 @@ Welcome to the manticore wiki!
 
 ## Examples
 
-Explore the [examples](https://github.com/trailofbits/manticore/tree/master/examples) directory to see how we use Manticore and find a few dozen sample programs you can run it on. For example, the [introduce_symbolic_bytes.py](/examples/script/introduce_symbolic_bytes.py) script demonstrates the taint analysis features of Manticore. 
+Explore the [examples](https://github.com/trailofbits/manticore/tree/master/examples) directory to find sample binaries and scripts that demonstrate the API. For example, the [introduce_symbolic_bytes.py](/examples/script/introduce_symbolic_bytes.py) script demonstrates how to use the API for taint analysis.
 
 Writing a solver for the [multiple-styles](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles) binary will teach you a lot about the features of Manticore. We recommend reviewing a writeup for it that uses both [symbolic execution](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-2multiple_styles_symbolic_solve-py) and [binary instrumentation](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-1multiple_styles_concrete_solve-py).
 
-We love when our users contribute new examples of their own. Please consider making a PR or simply letting our development team know if you write one. We're happy to offer bounties from stickers to mugs to cash for them.
+We love when our users contribute new examples of their own. Please consider making a PR or simply letting our development team know if you write one. We're happy to offer bounties from stickers to [mugs](https://twitter.com/trailofbits/status/849988694526365698) to [cash](https://www.bountysource.com/teams/trailofbits) for them.
 
 ## FAQ
 
