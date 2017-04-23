@@ -40,3 +40,17 @@ Command "/root/.virtualenvs/manticore/bin/python -u -c "import setuptools, token
 ```
 
 Upgrade `pip` and run it again. ¯\_(ツ)_/¯
+
+### "ImportError: ERROR: fail to load the dynamic library."
+
+You got an error running Manticore and it looks something like this:
+
+```
+  File "/root/.virtualenvs/manticore/local/lib/python2.7/site-packages/manticore/core/cpu/abstractcpu.py", line 1, in <module>
+    from capstone import *
+  File "/root/.virtualenvs/manticore/local/lib/python2.7/site-packages/capstone/__init__.py", line 230, in <module>
+    raise ImportError("ERROR: fail to load the dynamic library.")
+ImportError: ERROR: fail to load the dynamic library.
+```
+
+You got caught by a [known issue](https://github.com/aquynh/capstone/issues/445) in capstone. Try reinstalling capstone with the --no-binary flag.
