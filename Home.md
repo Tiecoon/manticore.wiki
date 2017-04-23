@@ -31,16 +31,6 @@ FrankenPSE was designed to tightly integrate with the Trail of Bits CRS. This in
 
 We need to use the `--no-binary` flag to workaround a [known issue](https://github.com/aquynh/capstone/issues/445) in Capstone, and that feature is only available in pip 7.1.0 or higher. You may be able to use a lower version of pip by using the `--no-use-wheel` flag instead.
 
-### "Running setup.py install for Manticore ... error"
-
-You got an error installing Manticore with pip. It may have given you an error like this one:
-
-```
-Command "/root/.virtualenvs/manticore/bin/python -u -c "import setuptools, tokenize;__file__='/tmp/pip-YEEmdY-build/setup.py';f=getattr(tokenize, 'open', open)(__file__);code=f.read().replace('\r\n', '\n');f.close();exec(compile(code, __file__, 'exec'))" install --record /tmp/pip-6t6cfO-record/install-record.txt --single-version-externally-managed --compile --install-headers /root/.virtualenvs/manticore/include/site/python2.7/Manticore" failed with error code -9 in /tmp/pip-YEEmdY-build/
-```
-
-Upgrade `pip` and run it again. ¯\_(ツ)_/¯
-
 ### "ImportError: ERROR: fail to load the dynamic library."
 
 You got an error running Manticore and it looks something like this:
@@ -54,3 +44,13 @@ ImportError: ERROR: fail to load the dynamic library.
 ```
 
 You got caught by a [known issue](https://github.com/aquynh/capstone/issues/445) in capstone. Try reinstalling capstone with the --no-binary flag.
+
+### "Running setup.py install for Manticore ... error"
+
+You got an error installing Manticore with pip. It may have given you an error like this one:
+
+```
+Command "/root/.virtualenvs/manticore/bin/python -u -c "import setuptools, tokenize;__file__='/tmp/pip-YEEmdY-build/setup.py';f=getattr(tokenize, 'open', open)(__file__);code=f.read().replace('\r\n', '\n');f.close();exec(compile(code, __file__, 'exec'))" install --record /tmp/pip-6t6cfO-record/install-record.txt --single-version-externally-managed --compile --install-headers /root/.virtualenvs/manticore/include/site/python2.7/Manticore" failed with error code -9 in /tmp/pip-YEEmdY-build/
+```
+
+Upgrade `pip` and run it again. ¯\_(ツ)_/¯
