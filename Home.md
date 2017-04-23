@@ -43,4 +43,4 @@ You got an error running Manticore and it looks something like this:
 ImportError: ERROR: fail to load the dynamic library.
 ```
 
-You got caught by a [known issue](https://github.com/aquynh/capstone/issues/445) in capstone. Try reinstalling capstone with the --no-binary flag.
+This is a [known issue](https://github.com/aquynh/capstone/issues/445) in capstone. Try reinstalling capstone with the --no-binary flag.
