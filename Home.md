@@ -9,7 +9,7 @@ Welcome to the manticore wiki!
 
 Explore the [examples](https://github.com/trailofbits/manticore/tree/master/examples) directory to find sample binaries and scripts that demonstrate the API.
 
-We recommend start with the following examples:
+We recommend starting with the following examples:
 
 * [introduce_symbolic_bytes.py](/examples/script/introduce_symbolic_bytes.py): demonstrates taint analysis
 * [multiple-styles](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles): solved via [binary instrumentation](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-1multiple_styles_concrete_solve-py)
