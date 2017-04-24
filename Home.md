@@ -3,7 +3,7 @@ Welcome to the manticore wiki!
 ## Documentation
 
 * [Learn about Manticore basics](http://slides.com/jpsmith/let-s-learn-some-manticore)
-* [View the HTML API docs](https://www.dropbox.com/s/c36bofty0r2t4bz/manticore-html-docs.zip?dl=0) (temporary location)
+* [HTML API docs](https://manticore.readthedocs.io/en/latest/)
 
 ## Examples
 
