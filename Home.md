@@ -12,7 +12,7 @@ Explore the [examples](https://github.com/trailofbits/manticore/tree/master/exam
 We recommend starting with the following examples:
 
 * [introduce_symbolic_bytes.py](/examples/script/introduce_symbolic_bytes.py): demonstrates taint analysis
-* [Building an exploit](wiki/Exploit-Generation-Example) with Manticore: demonstrates crash analysis
+* [Building an exploit](wiki/Exploit-Generation-Example): demonstrates crash analysis
 * [multiple-styles](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles): solved via [binary instrumentation](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-1multiple_styles_concrete_solve-py)
  and [symbolic execution](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-2multiple_styles_symbolic_solve-py)
 
