@@ -17,7 +17,7 @@ We recommend starting with the following examples:
  and [symbolic execution](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10#file-2multiple_styles_symbolic_solve-py)
 
 
-We love when users contribute new examples of their own. Please consider making a PR or simply [letting our development team know](https://empireslacking.herokuapp.com) if you write one. We're happy to offer bounties from [stickers](https://twitter.com/trailofbits/status/270978150081650688) to [mugs](https://twitter.com/trailofbits/status/849988694526365698) to [cash](https://www.bountysource.com/teams/trailofbits) for them.
+We love when users contribute new examples of their own! Consider making a PR or simply [letting our development team know](https://empireslacking.herokuapp.com) if you write one. We're happy to offer bounties from [stickers](https://twitter.com/trailofbits/status/270978150081650688) to [mugs](https://twitter.com/trailofbits/status/849988694526365698) to [cash](https://www.bountysource.com/teams/trailofbits) for them.
 
 ## FAQ
 
