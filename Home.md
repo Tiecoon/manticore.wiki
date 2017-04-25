@@ -4,6 +4,7 @@ Welcome to the manticore wiki!
 
 * [Learn about Manticore basics](http://slides.com/jpsmith/let-s-learn-some-manticore)
 * [HTML API docs](https://manticore.readthedocs.io/en/latest/)
+* [Join #manticore on our Slack](https://empireslacking.herokuapp.com)
 
 ## Examples
 
@@ -11,12 +12,19 @@ Explore the [examples](https://github.com/trailofbits/manticore/tree/master/exam
 
 We recommend starting with the following examples:
 
-* [introduce_symbolic_bytes.py](/examples/script/introduce_symbolic_bytes.py): demonstrates taint analysis
-* [Building an exploit](wiki/Exploit-Generation-Example): demonstrates crash analysis
 * [multiple-styles writeup](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles): demonstrates binary instrumentation
  and symbolic execution
+* [introduce_symbolic_bytes.py](/examples/script/introduce_symbolic_bytes.py): demonstrates taint analysis
+* [Building an exploit](wiki/Exploit-Generation-Example): demonstrates crash analysis
 
-We love when users contribute new examples of their own! Consider making a PR or simply [letting our development team know](https://empireslacking.herokuapp.com) if you write one. We're happy to offer bounties from [stickers](https://twitter.com/trailofbits/status/270978150081650688) to [mugs](https://twitter.com/trailofbits/status/849988694526365698) to [cash](https://www.bountysource.com/teams/trailofbits) for them.
+## Bounties
+
+We're happy to offer bounties of $50, $100, or $200 for contributions to Manticore. [Mugs](https://twitter.com/trailofbits/status/849988694526365698) and [stickers](https://twitter.com/trailofbits/status/270978150081650688) are also available. [Contact us](manticore@trailofbits.com) for a bounty payout if you:
+
+* Publish a challenge writeup using Manticore. We'll add you to the list of references on this wiki.
+* Implement a new syscall or instruction. Help us get coverage of more complex binaries.
+* Add new features like [Python3](https://github.com/trailofbits/manticore/issues/45) compatibility or [macOS](https://github.com/trailofbits/manticore/issues/110) support.
+* Fix any bug!
 
 ## FAQ
 
