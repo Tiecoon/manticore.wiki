@@ -46,7 +46,7 @@ We need to use the `--no-binary` flag to workaround a [known issue](https://gith
 
 ### "ImportError: ERROR: fail to load the dynamic library."
 
-You got an error running Manticore and it looks something like this:
+You ran Manticore and it errored on something like this:
 
 ```
   File "/root/.virtualenvs/manticore/local/lib/python2.7/site-packages/manticore/core/cpu/abstractcpu.py", line 1, in <module>
