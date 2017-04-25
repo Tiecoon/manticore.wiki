@@ -12,7 +12,7 @@ Explore the [examples](https://github.com/trailofbits/manticore/tree/master/exam
 
 We recommend starting with the following examples:
 
-* [multiple-styles writeup](https://github.com/trailofbits/manticore/blob/master/examples/linux/binaries/multiple-styles): demonstrates binary instrumentation
+* [multiple-styles writeup](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10): demonstrates binary instrumentation
  and symbolic execution
 * [introduce_symbolic_bytes.py](/examples/script/introduce_symbolic_bytes.py): demonstrates taint analysis
 * [Building an exploit](wiki/Exploit-Generation-Example): demonstrates crash analysis
