@@ -21,7 +21,7 @@ We recommend starting with the following examples:
 
 We're happy to offer bounties of $50, $100, or $200 for contributions to Manticore. [Mugs](https://twitter.com/trailofbits/status/849988694526365698) and [stickers](https://twitter.com/trailofbits/status/270978150081650688) are also available. [Contact us](manticore@trailofbits.com) for a bounty payout if you:
 
-* Publish a challenge writeup using Manticore. We'll add you to the list of references on this wiki.
+* Publish a challenge writeup. We'll add you to the list of references on this wiki.
 * Implement a new syscall or instruction. Help us get coverage of more complex binaries.
 * Add new features like [Python3](https://github.com/trailofbits/manticore/issues/45) compatibility or [macOS](https://github.com/trailofbits/manticore/issues/110) support.
 * Fix any bug!
