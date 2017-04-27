@@ -1,9 +1,4 @@
 
-
-## Source Tree
-
-
-
 ## Adding a Syscall
 
 > as of c78ea5c9109191654d26c7bfd2bedd662dafcdc5
