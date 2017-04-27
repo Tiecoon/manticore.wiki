@@ -24,7 +24,7 @@ We're happy to offer bounties of $50, $100, or $200 for contributions to Mantico
 [Contact us](https://empireslacking.herokuapp.com) for a bounty payout if you:
 
 * Publish a challenge writeup. We'll add you to the list of references on this wiki.
-* Implement a new [syscall or instruction](wiki/Hacking-on-Manticore). Help us get coverage of more complex binaries.
+* Implement a new [syscall](wiki/Hacking-on-Manticore#adding-a-syscall) or [instruction](wiki/Hacking-on-Manticore#adding-an-instruction). Help us get coverage of more complex binaries.
 * Add a new feature like [Python3](https://github.com/trailofbits/manticore/issues/45) compatibility, [macOS](https://github.com/trailofbits/manticore/issues/110) support, or better [CLI output](https://github.com/trailofbits/manticore/issues/183).
 * Fix any bug! Try looking through the [easy](https://github.com/trailofbits/manticore/labels/easy) label.
 
