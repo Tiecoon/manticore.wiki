@@ -9,3 +9,6 @@ def patch_printf(state):
   # state.cpu.RAX = some_return_value (if you also care about the function's return value, just set the appropriate register to it!)
 ```
 
+## Abandoning irrelevant states
+
+The `state.abandon()` API is really useful for making an analysis run faster. If you know that you aren't interested in certain code paths, hook on them, and simply just call `state.abandon()`.
