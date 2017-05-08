@@ -6,7 +6,7 @@ For example, printf could be a pretty expensive function to symbolically execute
 @m.hook(first_instruction_of_printf)
 def patch_printf(state):
   state.cpu.PC = address_of_printf_ret
-  # state.cpu.RAX = some_return_value (if you also care about the function's return value, just set the appropriate register to it!)
+  # state.cpu.RAX = some_return_value (if you also care about the function's return value (maybe strlen?), just set the appropriate register to it!)
 ```
 
 ## Abandoning irrelevant states
