@@ -68,7 +68,7 @@ manticore/
 ├── __init__.py
 ├── __main__.py
 ├── manticore.py # high level API object
-├── models # operating system models implemented here
+├── platforms # operating system models implemented here
 │   ├── cgcrandom.py
 │   ├── decree.py
 │   ├── __init__.py
