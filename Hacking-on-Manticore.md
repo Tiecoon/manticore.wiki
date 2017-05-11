@@ -1,18 +1,17 @@
 
 ## Adding a Syscall
 
-> as of c78ea5c9109191654d26c7bfd2bedd662dafcdc5
+> as of a0717aa661c0b04d5f73879b265da4da05756630
 
 To implement a Linux syscall:
 
-- Open `manticore/models/linux.py`
-- Add a method to the `SLinux` (Symbolic Linux) class for your syscall. Conventionally, they are currently prefixed with `sys_`. The arguments to this method should be
+- Look up the name of your syscall in `manticore/platforms/linux_syscalls.py` to get the correct name of your syscall for the corresponding syscall number.
+- In `manticore/platforms/linux.py`, add a method to the `SLinux` (Symbolic Linux) class for your syscall. Name your method precisely the name above. The arguments to this method should be
   - 1: `self` (standard Python self variable)
   - 2: `cpu` (`manticore.core.abstractcpu.Cpu` object representing current cpu state)
   - 3+: arguments to the syscall
 - Implement the logic of the syscall in this method, using the [`Cpu` APIs](http://manticore.readthedocs.io/en/latest/api.html#cpu) as needed
 - The method should return the value returned by the syscall
-- If this is a 64 bit syscall, edit the local dictionary in `Linux.syscall`, and add your method with the appropriate syscall number. If it's a 32 bit syscall, edit `Linux.int80`.
 
 ## Adding an Instruction
 
