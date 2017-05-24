@@ -17,6 +17,8 @@ We recommend starting with the following examples:
 * [introduce_symbolic_bytes.py](https://github.com/trailofbits/manticore/blob/master/examples/script/introduce_symbolic_bytes.py): demonstrates taint analysis
 * [Building an exploit](wiki/Exploit-Generation-Example): demonstrates crash analysis
 
+More complex examples are also available in the [manticore-examples](https://github.com/trailofbits/manticore-examples) repository
+
 ## Bounties
 
 We're happy to offer bounties of $50, $100, or $200 for contributions to Manticore. [Mugs](https://twitter.com/trailofbits/status/849988694526365698) and [stickers](https://twitter.com/trailofbits/status/270978150081650688) are also available.
