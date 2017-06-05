@@ -84,3 +84,9 @@ manticore/
     ├── iterpickle.py
     └── nointerrupt.py
 ```
+
+## Building the html docs
+
+- Do a Manticore dev install (see README), or just install Sphinx
+- `cd docs`
+- `make html`
