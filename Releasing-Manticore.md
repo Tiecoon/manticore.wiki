@@ -9,5 +9,6 @@ To release manticore
 
 ## Resources
 
+- https://packaging.python.org/tutorials/distributing-packages/
 - http://python-packaging.readthedocs.io/en/latest/index.html
 - http://python-packaging.readthedocs.io/en/latest/minimal.html#publishing-on-pypi
