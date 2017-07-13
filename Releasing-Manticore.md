@@ -5,3 +5,9 @@ To release manticore
 3. Push to pypi
     - `python setup.py sdist`
     - `twine upload dist/*`
+
+
+## Resources
+
+- http://python-packaging.readthedocs.io/en/latest/index.html
+- http://python-packaging.readthedocs.io/en/latest/minimal.html#publishing-on-pypi
