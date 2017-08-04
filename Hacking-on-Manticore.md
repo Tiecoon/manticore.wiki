@@ -1,3 +1,8 @@
+## Event System
+
+Manticore implements a synchronous publish/subscribe system for executing code when certain analysis events happen.
+
+If you are implementing an event handler there are certain things you need to know about locking: https://github.com/trailofbits/manticore/pull/433#issuecomment-320056828
 
 ## Adding a Syscall
 
