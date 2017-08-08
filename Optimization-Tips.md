@@ -1,3 +1,7 @@
+## Modeling functions
+
+See here: http://manticore.readthedocs.io/en/latest/models.html
+
 ## Patching out functions
 
 For example, printf could be a pretty expensive function to symbolically execute, but doesn't actually affect the program. You can use a manticore hook to effectively patch it out.
