@@ -4,6 +4,38 @@ Manticore implements a synchronous publish/subscribe system for executing code w
 
 If you are implementing an event handler there are certain things you need to know about locking: https://github.com/trailofbits/manticore/pull/433#issuecomment-320056828
 
+### Existing events that get produced
+
+The following classes produce the following events:
+- `manticore.core.cpu.Cpu`
+  - `will_write_register`, arguments: `register`, `value`
+  - `did_write_register`, arguments: `register`, `value`
+  - `will_read_register`, arguments: `register`
+  - `did_read_register`, arguments: `register`, `value`
+  - `will_write_memory`, arguments: `where`, `expression`, size
+  - `did_write_memory`, arguments: `where`, `expression`, size
+  - `will_read_memory`, arguments: `where`, `size`
+  - `did_read_memory`, arguments: `where`, `value`, `size`
+  - `will_decode_instruction`, arguments: `pc`
+  - `will_execute_instruction`, arguments: `instruction`
+  - `will_emulate_instruction`, arguments: `instruction`
+  - `did_emulate_instruction`, arguments: `instruction`
+  - `did_execute_instruction`, arguments: `instruction`
+- `manticore.core.Executor`
+  - `did_add_state`, arguments: `state_id`, `state`
+  - `will_generate_testcase`, arguments: `state`, `prefix`, `message`
+  - `will_fork_state`, arguments: `state`, `expression`, `solutions`, `policy`
+  - `forking_state`, arguments: `state`, `expression`, `new_value`, `policy`
+  - `will_load_state`, arguments: `current_state`, `current_state_id`
+  - `will_terminate_state`, arguments: `current_state`, `current_state_id`, `message` or `exception`
+  - `will_finish_run`
+  - All events produced by currently-executing `manticore.core.State`
+- `manticore.core.State`
+  - `state_generate_inputs`, arguments: `name`, `message`
+  - All events produced by `manticore.platforms.Platform` 
+- `manticore.platforms.Platform`
+  - All events produced by `manticore.core.cpus.Cpu` 
+
 ## Adding a Syscall
 
 > as of a0717aa661c0b04d5f73879b265da4da05756630
