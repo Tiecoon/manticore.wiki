@@ -1,11 +1,31 @@
 To release manticore
 
 1. Merge a PR bumping the version number in setup.py, and updating the changelog with the version being released
+e.g. https://github.com/trailofbits/manticore/compare/0.1.3...HEAD
 2. Tag that commit with the version number, and push tags
 3. Push to pypi
     - `python setup.py sdist`
     - `twine upload dist/*`
 
+
+## changelog writing tips
+
+use the github diff links to see all the commits between the last release and now,  eg https://github.com/trailofbits/manticore/compare/0.1.3...HEAD
+
+start with the categories of changes from keepachangelog
+
+```
+Types of changes
+
+Added for new features.
+Changed for changes in existing functionality.
+Deprecated for soon-to-be removed features.
+Removed for now removed features.
+Fixed for any bug fixes.
+Security in case of vulnerabilities.
+```
+
+and start categorizing features/commits from the diff into those
 
 ## Resources
 
