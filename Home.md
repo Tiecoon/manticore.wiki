@@ -69,7 +69,7 @@ If you would like to cite Manticore, you can use this bibtex.
 ```
 @misc{trailofbits-manticore,
   title  = "Manticore: Symbolic Execution for Humans",
-  author = "Trail of Bits",
-  note   = {\url{https://github.com/trailofbits/manticore}}
+  author ="Trail of Bits",
+  howpublished   = {\url{https://github.com/trailofbits/manticore}}
 }
 ```
