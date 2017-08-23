@@ -61,3 +61,15 @@ ImportError: ERROR: fail to load the dynamic library.
 ```
 
 This is a [known issue](https://github.com/aquynh/capstone/issues/445) in capstone. Try reinstalling capstone with the --no-binary flag.
+
+## Citation
+
+If you would like to cite Manticore, you can use this bibtex.
+
+```
+@misc{trailofbits-manticore,
+  title  = "Manticore: Symbolic Execution for Humans",
+  author = "Trail of Bits",
+  note   = {\url{https://github.com/trailofbits/manticore}}
+}
+```
