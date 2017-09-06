@@ -7,7 +7,13 @@ git clone https://github.com/trailofbits/manticore.git && cd manticore
 pip install --no-binary keystone-engine -e .[dev]
 ```
 
-You can run the tests with the commands below:
+Note: That pip command tries to install to the system install directory, which might fail with "Permission Denied". We recommend alternatively using a virtualenv or a user install (`pip install --no-binary keystone-engine --user -e .[dev]`; installs everything into ~/.local).
+
+The `-e` flag to pip will install the package in "editable" mode. This means you don't have to reinstall the package after making changes to the source.
+
+
+
+You can run the tests with the commands below. The `nosetests` utility is installed automatically by that pip command line and can be used to conveniently run tests.
 
 ```
 cd manticore
@@ -30,6 +36,9 @@ period via the --process-timeout flag. E.g.,
 nosetests --processes=8 --process-timeout=120 tests/test_binaries.py
 ```
 
+### Text Editors
+
+We use a range of text editors, including PyCharm and Vim. @mossberg likes PyCharm because it catches a lot of silly bugs for him ;)
 
 
 ## Event System
