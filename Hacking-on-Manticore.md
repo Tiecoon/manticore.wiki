@@ -92,6 +92,8 @@ To implement a Linux syscall:
   - 3+: arguments to the syscall
 - Implement the logic of the syscall in this method, using the [`Cpu` APIs](http://manticore.readthedocs.io/en/latest/api.html#cpu) as needed
 - The method should return the value returned by the syscall
+### Note on syscalls
+When adding syscalls, make sure you're implementing the semantics defined by the system call, and not the similarly-named libc implementation. This mostly entails how you communicate error, for example, returning a negative `errno` value instead of returning `-1` and setting a global. Check the linux source for the uses of `SYSCALL_DEFINEn` (where `n` is number of arguments. For more information, see [adding-syscalls.rst](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/process/adding-syscalls.rst)) macros.
 
 ## Adding an Instruction
 
