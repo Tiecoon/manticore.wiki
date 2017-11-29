@@ -111,6 +111,10 @@ To implement a cpu instruction:
     - 2+ one argument for every operand in `instruction.operands` as decoded by Capstone. The types of these arguments are `manticore.core.abstractcpu.Operand` which is a light wrapper over a Capstone operand object (e.g. ArmOp)) and notably support convenience `.read` and `.write` methods.
 - Implement the instruction's effects
 
+## Using PDB
+
+You can use [pdb](https://docs.python.org/2/library/pdb.html) to debug your Manticore hooks. However, you must run Manticore in single-process mode (i.e. call `Manticore.run(procs=1)`, or don't specify it at all) for this to work. Doing so when executing a multi-worker analysis run will cause `pdb.set_trace()` and other interactive commands to fail.
+
 ## Source Tree
 
 ```
