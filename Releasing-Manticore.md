@@ -1,6 +1,6 @@
 To release manticore
 
-1. Merge a PR bumping the version number in setup.py, bumping the version number in __main__.py (--version), and updating the changelog with the version being released
+1. Merge a PR bumping the version number in setup.py, bumping the version number in __main__.py (--version), and updating the changelog with the version being released. Conventional commit message is "Manticore x.y.z"
 2. Based on external contribution activity in this last release, tell dan who to send bounties to
 3. Tag that commit with the version number, and push tags
 4. Push to pypi
