@@ -8,7 +8,9 @@ To release manticore
     - `twine upload dist/*`
 
 
-## changelog writing tips
+## tips
+
+readmes and changelogs are content best edited in a collaborative editing environment like google docs (vs gh pr)
 
 use the github diff links to see all the commits between the last release and now,  eg https://github.com/trailofbits/manticore/compare/0.1.3...HEAD
 
