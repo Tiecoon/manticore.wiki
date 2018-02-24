@@ -7,14 +7,13 @@ To release manticore
     - `python setup.py sdist`
     - `twine upload dist/*`
 
+## Tips
 
-## tips
+Readmes and changelogs are content best edited in a collaborative editing environment like Google Docs (vs GH Pull Request).
 
-readmes and changelogs are content best edited in a collaborative editing environment like google docs (vs gh pr)
+Use the Github diff links to see all the commits between the last release and now, e.g. https://github.com/trailofbits/manticore/compare/0.1.3...HEAD
 
-use the github diff links to see all the commits between the last release and now,  eg https://github.com/trailofbits/manticore/compare/0.1.3...HEAD
-
-start with the categories of changes from keepachangelog
+Start with the categories of changes from keepachangelog
 
 ```
 Types of changes
