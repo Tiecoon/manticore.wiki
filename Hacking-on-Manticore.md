@@ -27,6 +27,9 @@ nosetests tests/test_armv7cpu.py:Armv7CpuInstructions
 nosetests tests/test_armv7cpu.py:Armv7CpuInstructions.test_mov_imm_min
 ```
 
+Alternatively, you can invoke tests via `python -m nose`.
+
+
 Moreover, you can invoke multiprocess test invocation via the --processes
 flag. Note, however, that several tests (e.g., tests/test_memdumps.py) require
 longer execution times, thus you need to specify the appropriate timeout
