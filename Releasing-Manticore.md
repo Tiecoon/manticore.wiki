@@ -6,6 +6,7 @@ To release manticore
 4. Push to pypi
     - `python setup.py sdist`
     - `twine upload dist/*`
+5. Update the github releases page https://github.com/trailofbits/manticore/releases
 
 ## Tips
 
