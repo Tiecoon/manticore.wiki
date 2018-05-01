@@ -11,7 +11,6 @@ Strings
 * Functions that read in data (e,g, `readlines`, `popen`) will return `str`. In python3 `str` is basically a unicode string, and in python2 they're basically bytestrings. Use the helper methods to make sure you're ready for either case.
 * Use the string literals `u'foo'` or `b'foo'` rather than `'foo'` to avoid ambiguities, if you can.
 * `io.StringIO` similarly now handles unicode rather than bytestrings.
-* `popen()` with `universal_newlines=True` will return a bytestring no matter which version of python you use, which can be helpful. 
 
 Other types
 * Use the `is*` methods in `utils/helpers.py` for checking types. Libfuture introduces python3 compatible replacement types for types like `bytes`, `int`, `object` etc. This is largely good but can be a weird headache if you are doing literal typechecking. E.g., a string could potentially be a `newstring` if it came from manticore, or `str` if it came from a different library. Most of the headaches have already been worked through.
