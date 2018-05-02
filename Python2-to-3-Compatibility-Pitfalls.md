@@ -20,5 +20,5 @@ Other types
 
 Python object model / metaclasses
 * `__hash__` needs to be re-implemented if your class overrides `__eq__`. [Reference](http://python3porting.com/preparing.html?highlight=hash#implementing-hash)
-* Be careful with implementing custom `__hasattr__` and `__getattr__` methods. The resolution behaviors of these (vary between python2 and 3 in confusing ways)[https://eev.ee/blog/2016/07/31/python-faq-how-do-i-port-to-python-3/#old-style-classes]. Old-style classes should no longer be present, but make sure to double check.
+* Be careful with implementing custom `__hasattr__` and `__getattr__` methods. The resolution behaviors of these (vary between python2 and 3 in confusing ways)[https://hynek.me/articles/hasattr/].
 * Metaclass syntax and behavior is [pretty different](https://eev.ee/blog/2016/07/31/python-faq-how-do-i-port-to-python-3/#metaclass-syntax-has-changed) in python3. Manticore doesn't use this much, but be aware of it.
