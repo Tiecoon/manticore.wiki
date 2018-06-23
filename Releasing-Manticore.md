@@ -6,7 +6,7 @@ To release manticore
     - `git tag -a 0.1.xx -m "Manticore 0.1.xx - World Cup Release"`
     - `git push origin 0.1.xx` or `git push origin --tags`
 4. Push to pypi
-    - `python setup.py sdist`
+    - `python setup.py sdist`  # this creates the distribution file in dist/ folder
     - `twine upload dist/*`
 5. Update the github releases page https://github.com/trailofbits/manticore/releases
 
