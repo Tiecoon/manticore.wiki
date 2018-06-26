@@ -9,6 +9,7 @@ To release manticore
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
     - `twine upload dist/*`
 5. Update the github releases page https://github.com/trailofbits/manticore/releases
+6. Determine date for next release
 
 ## Tips
 
