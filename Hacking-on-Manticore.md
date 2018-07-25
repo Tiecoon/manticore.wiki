@@ -4,10 +4,10 @@ For a dev install that includes dependencies for tests, run:
 
 ```
 git clone https://github.com/trailofbits/manticore.git && cd manticore
-pip install --no-binary keystone-engine -e .[dev]
+pip3 install --no-binary keystone-engine -e .[dev]
 ```
 
-Note: That pip command tries to install to the system install directory, which might fail with "Permission Denied". We recommend alternatively using a virtualenv or a user install (`pip install --no-binary keystone-engine --user -e .[dev]`; installs everything into ~/.local).
+Note: That pip command tries to install to the system install directory, which might fail with "Permission Denied". We recommend alternatively using a virtualenv or a user install (`pip3 install --no-binary keystone-engine --user -e .[dev]`; installs everything into ~/.local).
 
 The `-e` flag to pip will install the package in "editable" mode. This means you don't have to reinstall the package after making changes to the source.
 
