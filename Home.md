@@ -33,6 +33,10 @@ We're happy to offer bounties of $50, $100, or $200 for contributions to Mantico
 
 ## FAQ
 
+### I'm seeing "Invalid memory access" messages when I run Manticore on native binaries. I don't think these are correct. Is this a Manticore bug?
+
+Maybe, but it might also be a bug in our disassembler dependency, [Capstone](https://github.com/aquynh/capstone/). One way to check is to try using the `--process-dependency-links` pip flag when installing Manticore. This will install the development branch of Capstone, which may contain useful bug fixes and potentially resolve the issue.
+
 ### How does Manticore compare to angr?
 
 Manticore is simpler. It has a smaller codebase, fewer dependencies and features, and an easier learning curve. If you come from a reverse engineering or exploitation background, you may find Manticore intuitive due to its lack of intermediate representation and overall emphasis on staying close to machine abstractions.
