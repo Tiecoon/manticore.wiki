@@ -4,7 +4,9 @@
   - `--txlimit` : put hard limit on symbolic tx's executed, if you know you shouldn't need more than a certain amount.
   - `--avoid-constants`
   - `--limit-loops` : extremely useful if the contract reassigns an array length
+  - `--txnoether` 
 - only enable detectors when you need them. each detector adds some performance overhead.
+
 
 ## Binary Analysis
 
