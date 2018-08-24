@@ -1,8 +1,18 @@
-## Modeling functions
+## Smart Contract Analysis
+
+- certain cli flags can help a lot
+  - `--txlimit` : put hard limit on symbolic tx's executed, if you know you shouldn't need more than a certain amount.
+  - `--avoid-constants`
+  - `--limit-loops` : extremely used if the contract reassigns an array length
+- only enable detectors when you need them. each detector adds some performance overhead.
+
+## Binary Analysis
+
+### Modeling functions
 
 See here: http://manticore.readthedocs.io/en/latest/models.html
 
-## Patching out functions
+### Patching out functions
 
 For example, printf could be a pretty expensive function to symbolically execute, but doesn't actually affect the program. You can use a manticore hook to effectively patch it out.
 
@@ -13,11 +23,11 @@ def patch_printf(state):
   # state.cpu.RAX = some_return_value (if you also care about the function's return value (maybe strlen?), just set the appropriate register to it!)
 ```
 
-## Abandoning irrelevant states
+### Abandoning irrelevant states
 
 The `state.abandon()` API is really useful for making an analysis run faster. If you know that you aren't interested in certain code paths, hook on them, and simply just call `state.abandon()`.
 
-## Adding temporary constraints
+### Adding temporary constraints
 
 Manticore supports adding temporary constraints that would otherwise overconstrain the state to aid in solving. For example (from `state.solve_buffer`)
 
