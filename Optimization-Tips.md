@@ -1,10 +1,10 @@
 ## Smart Contract Analysis
 
-- certain cli flags can help a lot
-  - `--txlimit` : put hard limit on symbolic tx's executed, if you know you shouldn't need more than a certain amount.
+- Certain cli flags can help a lot:
+  - `--txlimit`: put hard limit on symbolic transactions if you know you don't need more than a certain amount.
   - `--avoid-constants`
-  - `--limit-loops` : extremely useful if the contract reassigns an array length
-  - `--txnoether` 
+  - `--limit-loops`: extremely useful if the contract reassigns an array length
+  - `--txnoether`
 - Only enable detectors when you need them. Each detector adds some performance overhead.
 
 
