@@ -3,7 +3,7 @@ To release manticore
 1. Merge a PR bumping the version number in setup.py, bumping the version number in \_\_main\_\_.py (--version), and updating the changelog with the version being released. Conventional commit message is "Manticore x.y.z". In the changelog don't forget to update the number in the "unreleased" line and check the date is correct.
 2. Based on external contribution activity in this last release, send dan external contributors, emails, and links to their prs/contributions
 3. Tag that commit with the version number, and push tags. 
-    - `git tag -a 0.1.xx -m "Manticore 0.1.xx - World Cup Release"`
+    - `git tag -a 0.1.xx -m "Manticore 0.1.xx"`
     - `git push origin 0.1.xx` or `git push origin --tags`
 4. Push to pypi
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
