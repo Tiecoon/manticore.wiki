@@ -7,12 +7,13 @@ To release manticore
     - `git pull origin master`
     - `git tag -a 0.1.xx -m "Manticore 0.1.xx"`
     - `git push origin 0.1.xx` or `git push origin --tags`
-4. Push to pypi
+4. Make a draft in github releases page https://github.com/trailofbits/manticore/releases
+5. Push to pypi
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
     - `twine upload dist/*`
-5. Update the github releases page https://github.com/trailofbits/manticore/releases
-6. Confirm that readthedocs documentation was generated correctly https://manticore.readthedocs.io/en/latest/
-7. Determine date for next release
+6. Update the github releases page https://github.com/trailofbits/manticore/releases
+7. Confirm that readthedocs documentation was generated correctly https://manticore.readthedocs.io/en/latest/
+8. Determine date for next release
 
 ## Tips
 
