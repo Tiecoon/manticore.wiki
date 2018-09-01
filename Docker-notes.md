@@ -8,6 +8,7 @@ It is currently configured to build the latest master branch to a docker tag nam
 docker pull trailofbits/manticore
 OR
 docker build -t manticore . # from tree root, build container from Dockerfile
+```
 
 
 
