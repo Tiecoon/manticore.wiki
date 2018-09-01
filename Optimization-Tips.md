@@ -5,7 +5,7 @@
   - `--avoid-constants`
   - `--limit-loops` : extremely useful if the contract reassigns an array length
   - `--txnoether` 
-- only enable detectors when you need them. each detector adds some performance overhead.
+- Only enable detectors when you need them. Each detector adds some performance overhead.
 
 
 ## Binary Analysis
