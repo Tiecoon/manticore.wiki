@@ -7,7 +7,7 @@ To release manticore
     - `git pull origin master`
     - `git tag -a 0.1.xx -m "Manticore 0.1.xx"`
     - `git push origin 0.1.xx` or `git push origin --tags`
-4. Make a draft in github releases page https://github.com/trailofbits/manticore/releases
+4. Make a draft release in github releases page https://github.com/trailofbits/manticore/releases
 5. Push to pypi
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
     - `twine upload dist/*`
