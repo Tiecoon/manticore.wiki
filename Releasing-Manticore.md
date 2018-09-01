@@ -4,6 +4,7 @@ To release manticore
 2. Based on external contribution activity in this last release, send dan external contributors, emails, and links to their prs/contributions
 3. Tag that commit with the version number, and push tags. Check you are tagging _master_ branch 
     - `git checkout master`
+    - `git pull origin master`
     - `git tag -a 0.1.xx -m "Manticore 0.1.xx"`
     - `git push origin 0.1.xx` or `git push origin --tags`
 4. Push to pypi
