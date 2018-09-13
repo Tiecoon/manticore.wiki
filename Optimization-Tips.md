@@ -18,7 +18,7 @@ See here: http://manticore.readthedocs.io/en/latest/models.html
 
 For example, printf could be a pretty expensive function to symbolically execute, but doesn't actually affect the program. You can use a manticore hook to effectively patch it out.
 
-```
+```python
 @m.hook(first_instruction_of_printf)
 def patch_printf(state):
   state.cpu.PC = address_of_printf_ret
@@ -33,7 +33,7 @@ The `state.abandon()` API is really useful for making an analysis run faster. If
 
 Manticore supports adding temporary constraints that would otherwise overconstrain the state to aid in solving. For example (from `state.solve_buffer`)
 
-```
+```python
 buffer = self.cpu.read_bytes(addr, nbytes)
 result = []
 with self.constraints as temp_cs:
@@ -46,7 +46,7 @@ return result
 
 Similarly, you can use `with state as temp_state: ...`, but only changes to `state.constraints` will be local to the `with` block.
 
-```
+```python
 state.mem.write(addr, 'a')
 with state as temp_state:
     temp_state.mem.write(addr, 'b')
