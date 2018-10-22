@@ -9,6 +9,16 @@ pip3 install --no-binary keystone-engine -e .[dev]
 
 Note: That pip command tries to install to the system install directory, which might fail with "Permission Denied". We recommend alternatively using a virtualenv or a user install (`pip3 install --no-binary keystone-engine --user -e .[dev]`; installs everything into ~/.local).
 
+Also note that if your install crashes and you see something like this:
+```
+    building 'keystone' library
+    ../make-share.sh: 21: ../make-share.sh: cmake: not found
+    running install_lib
+    running install_data
+    error: can't copy 'src/build/llvm/lib/libkeystone.so': doesn't exist or not a regular file
+```
+you need to install `cmake` before.
+
 The `-e` flag to pip will install the package in "editable" mode. This means you don't have to reinstall the package after making changes to the source.
 
 
