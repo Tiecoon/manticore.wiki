@@ -17,7 +17,7 @@ Also note that if your install crashes and you see something like this:
     running install_data
     error: can't copy 'src/build/llvm/lib/libkeystone.so': doesn't exist or not a regular file
 ```
-you need to install `cmake` before.
+you need to install `cmake` e.g. from your distro package manager.
 
 The `-e` flag to pip will install the package in "editable" mode. This means you don't have to reinstall the package after making changes to the source.
 
