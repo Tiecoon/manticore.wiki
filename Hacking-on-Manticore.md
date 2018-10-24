@@ -58,6 +58,8 @@ We use a range of text editors, including PyCharm and Vim. @mossberg likes PyCha
 
 Manticore implements a synchronous publish/subscribe system for executing code when certain analysis events happen.
 
+More reading: https://github.com/Mach-II/Mach-II-Framework/wiki/Introduction-to-Implicit-Invocation-Architectures#EventbasedImplicitInvocation
+
 If you are implementing an event handler there are certain things you need to know about locking: https://github.com/trailofbits/manticore/pull/433#issuecomment-320056828
 
 ### Existing events that get produced
