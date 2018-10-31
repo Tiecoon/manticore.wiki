@@ -32,6 +32,10 @@ We're happy to offer bounties of $50, $100, or $200 for contributions to Mantico
 * Fix any bug! Try looking through the [easy](https://github.com/trailofbits/manticore/labels/easy) and [help wanted](https://github.com/trailofbits/manticore/labels/help%20wanted) labels.
 
 ## FAQ
+### Manticore was installed successfully, the API is accessible via py scripts, but the commandline `manticore` is not available
+
+Your `$PATH` can be set up incorrectly. You can still run manticore via `python -m mantcore`.
+A deeper fix involves adding the correct directory to your PATH environment variable
 
 ### I'm seeing "Invalid memory access" messages when I run Manticore on native binaries. I don't think these are correct. Is this a Manticore bug?
 
