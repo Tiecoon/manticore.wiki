@@ -13,18 +13,22 @@ To release manticore
 6. Make the distribution file.
     - Delete or manage what is in the dist/ folder so you do not accidentally upload anything else
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
+
 ** Uploading to pypi is not reversible please try it out on test.pypi.org first **
+
 7. Push to test pypi and test it
     - `twine  upload --repository-url https://test.pypi.org/legacy/ dist/*`
     - Check you see the correct version at https://test.pypi.org/project/manticore
     - Install it from test pypi (ideally on a fresh box):
         - `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple manticore`
+
 ** Uploading to pypi is not reversible please try it out on test.pypi.org first **
-6. Push to pypi
+
+8. Push to pypi
     - `twine upload dist/*`
-7. Update the github releases page https://github.com/trailofbits/manticore/releases
-8. Confirm that readthedocs documentation was generated correctly https://manticore.readthedocs.io/en/latest/
-9. Determine date for next release
+9. Update the github releases page https://github.com/trailofbits/manticore/releases
+10. Confirm that readthedocs documentation was generated correctly https://manticore.readthedocs.io/en/latest/
+11. Determine date for next release
 
 ## Tips
 
