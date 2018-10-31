@@ -34,7 +34,7 @@ We're happy to offer bounties of $50, $100, or $200 for contributions to Mantico
 ## FAQ
 ### On manticore version 0.2.2 EVM contracts terminate with INVALID/OOG with not apparent reason
 
-This happens because of a known bug in that specific manticore version. The gas limits are too small by default and then most complex transactions will just end in an Out Of Gas. Even complex constructors could end like this failing to make the contract account. Fix, just change the gas defaults:
+This happens because of a known bug in that specific manticore version. The gas limits are too small by default and then most complex transactions will just end with an OutOfGas exception. Even complex constructors could end like this failing to make the contract account. Fix, just change the gas defaults:
 ```
 import manticore.ethereum
 manticore.ethereum.ManticoreEVM.create_contract.__defaults__=(0, None, None, None, 0xffffffffffff)
