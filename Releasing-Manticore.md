@@ -5,7 +5,7 @@ To release manticore
 3.**Check you are tagging _master_ branch** 
     - `git checkout master`
     - `git pull origin master`
-    - python -m manticore --version _should_ show expected version
+    - `python -m manticore --version` _should_ show expected version
 4. Tag that commit with the version number, and push tags. 
     - `git tag -a 0.1.xx -m "Manticore 0.1.xx"`
     - `git push origin 0.1.xx` or `git push origin --tags`
