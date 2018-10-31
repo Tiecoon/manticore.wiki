@@ -32,6 +32,14 @@ We're happy to offer bounties of $50, $100, or $200 for contributions to Mantico
 * Fix any bug! Try looking through the [easy](https://github.com/trailofbits/manticore/labels/easy) and [help wanted](https://github.com/trailofbits/manticore/labels/help%20wanted) labels.
 
 ## FAQ
+### On manticore version 0.2.2 EVM contracts terminate with INVALID/OOG with not apparent reason
+
+This happens because of a known bug in that specific manticore version. The gas limits are too small by default and then most complex transactions will just end in an Out Of Gas. Even complex constructors could end like this failing to make the contract account. Fix, just change the gas defaults:
+```
+import manticore.ethereum
+manticore.ethereum.ManticoreEVM.create_contract.__defaults__=(0, None, None, None, 0xffffffffffff)
+manticore.ethereum.ManticoreEVM.transaction.__defaults__=(0xffffffffffff,)
+```
 ### Manticore was installed successfully, the API is accessible via py scripts, but the commandline `manticore` is not available
 
 Your `$PATH` can be set up incorrectly. You can still run manticore via `python -m mantcore`.
