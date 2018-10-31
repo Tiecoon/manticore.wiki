@@ -42,7 +42,7 @@ manticore.ethereum.ManticoreEVM.transaction.__defaults__=(0xffffffffffff,)
 ```
 ### Manticore was installed successfully, the API is accessible via py scripts, but the commandline `manticore` is not available
 
-Your `$PATH` can be set up incorrectly. You can still run manticore via `python -m mantcore`.
+Your `$PATH` can be set up incorrectly. You can still run manticore via `python -m manticore`.
 A deeper fix involves adding the correct directory to your PATH environment variable
 
 ### I'm seeing "Invalid memory access" messages when I run Manticore on native binaries. I don't think these are correct. Is this a Manticore bug?
