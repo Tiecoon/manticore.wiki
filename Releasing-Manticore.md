@@ -2,18 +2,20 @@ To release manticore
 
 1. **Merge a PR bumping the version number** in setup.py, bumping the version number in \_\_main\_\_.py (--version), and updating the changelog with the version being released. Conventional commit message is "Manticore x.y.z". In the changelog don't forget to update the number in the "unreleased" line and check the date is correct.
 2. Based on external contribution activity in this last release, send Suzanne external contributors, emails, and links to their prs/contributions, indicating their size (small, medium, large)
-3. Tag that commit with the version number, and push tags. **Check you are tagging _master_ branch** 
+3.**Check you are tagging _master_ branch** 
     - `git checkout master`
     - `git pull origin master`
+    - python -m manticore --version _should_ show expected version
+4. Tag that commit with the version number, and push tags. 
     - `git tag -a 0.1.xx -m "Manticore 0.1.xx"`
     - `git push origin 0.1.xx` or `git push origin --tags`
-4. Make a draft release in github releases page https://github.com/trailofbits/manticore/releases
-5. Push to pypi
+5. Make a draft release in github releases page https://github.com/trailofbits/manticore/releases
+6. Push to pypi
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
     - `twine upload dist/*`
-6. Update the github releases page https://github.com/trailofbits/manticore/releases
-7. Confirm that readthedocs documentation was generated correctly https://manticore.readthedocs.io/en/latest/
-8. Determine date for next release
+7. Update the github releases page https://github.com/trailofbits/manticore/releases
+8. Confirm that readthedocs documentation was generated correctly https://manticore.readthedocs.io/en/latest/
+9. Determine date for next release
 
 ## Tips
 
