@@ -9,7 +9,7 @@ To release manticore
 4. Tag that commit with the version number, and push tags. 
     - `git tag -a 0.1.xx -m "Manticore 0.1.xx"`
     - `git push origin 0.1.xx` or `git push origin --tags`
-5. Make a draft release in github releases page https://github.com/trailofbits/manticore/releases
+5. Make a draft release in github releases page https://github.com/trailofbits/manticore/releases. Select the right tag. The txt must be heavily based on the lastest part of the Changelog at this point: https://raw.githubusercontent.com/trailofbits/manticore/master/CHANGELOG.md 
 6. Push to pypi
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
     - `twine upload dist/*`
