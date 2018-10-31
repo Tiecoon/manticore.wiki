@@ -11,6 +11,7 @@ To release manticore
     - `git push origin 0.1.xx` or `git push origin --tags`
 5. Make a draft release in github releases page https://github.com/trailofbits/manticore/releases. Select the right tag. The txt must be heavily based on the lastest part of the Changelog at this point: https://raw.githubusercontent.com/trailofbits/manticore/master/CHANGELOG.md 
 6. Make the distribution file.
+    - Make a fresh clone of the repository `git clone git@github.com:trailofbits/manticore.git` (If you use you normal copy the distribution file may include unexpected files in tests/)
     - Delete or manage what is in the dist/ folder so you do not accidentally upload anything else
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
 
