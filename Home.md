@@ -32,36 +32,6 @@ We're happy to offer bounties of $50, $100, or $200 for contributions to Mantico
 * Fix any bug! Try looking through the [easy](https://github.com/trailofbits/manticore/labels/easy) and [help wanted](https://github.com/trailofbits/manticore/labels/help%20wanted) labels.
 
 ## FAQ
-### On manticore version 0.2.2 EVM contracts terminate with INVALID/OOG with not apparent reason
-
-This happens because of a known bug in that specific manticore version. The gas limits are too small by default and then most complex transactions will just end with an OutOfGas exception. Even complex constructors could end like this failing to make the contract account. Fix, just change the gas defaults:
-```
-import manticore.ethereum
-manticore.ethereum.ManticoreEVM.create_contract.__defaults__=(0, None, None, None, 0xffffffffffff)
-manticore.ethereum.ManticoreEVM.transaction.__defaults__=(0xffffffffffff,)
-```
-### Manticore was installed successfully, the API is accessible via py scripts, but the commandline `manticore` is not available
-
-Your `$PATH` can be set up incorrectly. Try running manticore via `python -m manticore`.
-
-It might be that you installed manticore with `sudo` (e.g. instead of in a Python virtual environment) and so you don't have permission to run the manticore script.
-If you are running our docker image, it might be that you overwritten `/home/manticore` path (e.g. by `-v some_dir_on_host:/home/manticore`) which contains the manticore script in `~/.local` directory.
-
-A deeper fix involves adding the correct directory to your `PATH` environment variable. On Linux you can find manticore script by using `locate`:
-```
-apt install locate
-updatedb  # may require sudo, updates locate cache
-locate bin/manticore
-```
-
-The last command will find all paths that contains `bin/manticore` and one of them should be your script. This way you can investigate whether:
-* you lack permissions
-* the script is there or is missing from the system
-* you are not in a proper Python virtual environment
-
-### I'm seeing "Invalid memory access" messages when I run Manticore on native binaries. I don't think these are correct. Is this a Manticore bug?
-
-Maybe, but it might also be a bug in our disassembler dependency, [Capstone](https://github.com/aquynh/capstone/). One way to check is to try using the `--process-dependency-links` pip flag when installing Manticore. This will install the development branch of Capstone, which may contain useful bug fixes and potentially resolve the issue.
 
 ### How does Manticore compare to angr?
 
@@ -74,6 +44,17 @@ Not exactly. The [Trail of Bits CRS](https://blog.trailofbits.com/2015/07/15/how
 Manticore is designed so an expert user can guide it, and therefore supports flexible APIs that help its users achieve specific goals. Manticore also supports more architectures and binary file formats.
 
 FrankenPSE was designed to tightly integrate with the Trail of Bits CRS. This includes sharing the same program snapshot representation as the [GRR fuzzer](https://github.com/trailofbits/grr). FrankenPSE is also x86-only and uses [microx](https://github.com/trailofbits/microx), a lightweight, single-instruction x86 instruction JIT executor.
+
+## Troubleshooting
+
+### On manticore version 0.2.2 EVM contracts terminate with INVALID/OOG with not apparent reason
+
+This happens because of a known bug in that specific manticore version. The gas limits are too small by default and then most complex transactions will just end with an OutOfGas exception. Even complex constructors could end like this failing to make the contract account. Fix, just change the gas defaults:
+```
+import manticore.ethereum
+manticore.ethereum.ManticoreEVM.create_contract.__defaults__=(0, None, None, None, 0xffffffffffff)
+manticore.ethereum.ManticoreEVM.transaction.__defaults__=(0xffffffffffff,)
+```
 
 ### "ImportError: ERROR: fail to load the dynamic library."
 
@@ -88,6 +69,30 @@ ImportError: ERROR: fail to load the dynamic library.
 ```
 
 This is a [known issue](https://github.com/aquynh/capstone/issues/445) in capstone. Try reinstalling capstone with the --no-binary flag.
+
+### I'm seeing "Invalid memory access" messages when I run Manticore on native binaries. I don't think these are correct. Is this a Manticore bug?
+
+Maybe, but it might also be a bug in our disassembler dependency, [Capstone](https://github.com/aquynh/capstone/). One way to check is to try using the `--process-dependency-links` pip flag when installing Manticore. This will install the development branch of Capstone, which may contain useful bug fixes and potentially resolve the issue.
+
+### Manticore was installed successfully, the API is accessible via py scripts, but the commandline `manticore` is not available
+
+Your `$PATH` can be set up incorrectly. Try running manticore via `python -m manticore`.
+
+It might be that you installed manticore with `sudo` (e.g. instead of in a Python virtual environment) and so you don't have permission to run the manticore script.
+
+If you are running our docker image, it might be that you overwritten `/home/manticore` path (e.g. by `-v some_dir_on_host:/home/manticore`) which contains the manticore script in `~/.local` directory.
+
+A deeper fix involves adding the correct directory to your `PATH` environment variable. On Linux you can find manticore script by using `locate`:
+```
+apt install locate
+updatedb  # may require sudo, updates locate cache
+locate bin/manticore
+```
+
+The last command will find all paths that contains `bin/manticore` and one of them should be your script. This way you can investigate whether:
+* you lack permissions
+* the script is there or is missing from the system
+* you are not in a proper Python virtual environment
 
 ## Citation
 
