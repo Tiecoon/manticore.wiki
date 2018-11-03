@@ -2,7 +2,7 @@ We recommend following the guidelines below to ensure Manticore tests achieve th
 
 ## General
 
-* **Always use an UNSAT check to verify properties, not SAT.** Testing that the constraints of a path are satisfiable (SAT) does not mean that the constraints are always true, but only that these constraints are satisfiable for at least one valuation of the inputs. A property should be tested by checking the unsatisfiability (UNSAT) of the negation of the property. Applicable APIs include state.must_be_true and state.can_be_true.
+* Always use an UNSAT check to verify properties, not SAT. Testing that the constraints of a path are satisfiable (SAT) does not mean that the constraints are always true, but only that these constraints are satisfiable for at least one valuation of the inputs. A property should be tested by checking the unsatisfiability (UNSAT) of the negation of the property. Applicable APIs include state.must_be_true and state.can_be_true.
 
 ## Smart Contract Analysis
 
