@@ -2,10 +2,8 @@ Welcome to the manticore wiki!
 
 ## Documentation
 
-* [Learn about Manticore basics](http://slides.com/jpsmith/let-s-learn-some-manticore)
 * [HTML API docs](https://manticore.readthedocs.io/en/latest/)
 * [Join #manticore on our Slack](https://empireslacking.herokuapp.com)
-* [Manticore Ethereum Workshop slides](https://github.com/trailofbits/workshops/blob/master/Manticore%20-%20EthCC%202018/exercise.pdf)
 
 ## Examples
 
