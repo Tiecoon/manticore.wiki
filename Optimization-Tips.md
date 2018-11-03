@@ -1,6 +1,6 @@
 ## Smart Contract Analysis
 
-- Certain cli flags can help a lot:
+- Certain CLI flags can help a lot:
   - `--txlimit`: put hard limit on symbolic transactions if you know you don't need more than a certain amount.
   - `--avoid-constants`
   - `--limit-loops`: extremely useful if the contract reassigns an array length
