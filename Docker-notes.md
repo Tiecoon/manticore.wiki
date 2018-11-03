@@ -13,7 +13,7 @@ docker images # view images
 
 Docker Hub automatically detects changes on Github and builds new images. It builds two sets of images:
 
-* the latest git tag that matches `/^[0-9.]+$/` (version number) to a docker tag named `latest`
+* the latest git tag that matches `/^[0-9.]+$/` (a version number) to a docker tag named `latest`
 * the master branch to a docker tag named `master`
 
 Users will get the `latest` tag when they run `docker pull trailofbits/manticore`
