@@ -2,7 +2,7 @@ Manticore includes built-in "detectors" for certain properties of Ethereum smart
 
 ## List of Ethereum Detectors
 
-No detectors are run by default. Run Manticore with `--detect-all` to enable all detectors.
+No detectors are run by default. Run Manticore with `--detect-all` to enable all detectors. These analyses default to off because each detector will increase the number of solver queries conducted, and can add 50% or more performance overhead.
 
 | Detector      | Description |
 | ------------- |-------------|
