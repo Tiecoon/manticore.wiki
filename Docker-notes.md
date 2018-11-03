@@ -20,7 +20,7 @@ Users will get the `latest` tag when they run `docker pull trailofbits/manticore
 
 > Ensure tag names _only_ contain the version with no other characters (e.g. v0.2.1) so the regex will match.
 
-Run this command from the project root if you want to build a new Docker container from the included Dockerfile:
+If you want to build a new container from the included Dockerfile, run this command from the project root:
 
 ```
 docker build -t manticore . # from tree root, build container from Dockerfile
