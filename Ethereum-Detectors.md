@@ -17,3 +17,4 @@ Note, no detectors are run by default. To enable all detectors, run Manticore wi
 | --detect-selfdestruct | Reachable SELFDESTRUCT instructions |
 | --detect-externalcall | Reachable external call or ether leak to sender or arbitrary address |
 | --detect-env-instr | Use of potentially unsafe or manipulable instructions |
+| --detect-race-condition | Possible transaction race conditions (transaction order dependence) |
