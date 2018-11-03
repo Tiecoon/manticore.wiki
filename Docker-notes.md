@@ -1,16 +1,26 @@
-We use Docker Hub so users can download prebuilt Manticore docker images.
+Pre-built Manticore docker images are available on Docker Hub. Consider using Docker if you're having trouble with pip.
 
-Docker Hub automatically detects changes on Github and builds new images. It is configured to build the latest master branch to a docker tag named "master". It is configured to build the latest tag that matches the "/^[0-9.]+$/" regex (version number) to a docker tag named "latest". By default docker uses the "latest" tag name in the "docker pull" command, so users will get the latest release when they "docker pull".
-
-For this reason, it is important that tag names contain _only_ the name of the version, with no other characters (e.g. v0.2.1), so the regex will match.
+## Using the Docker image
 
 ```
 docker pull trailofbits/manticore
-OR
-docker build -t manticore . # from tree root, build container from Dockerfile
-
-
 docker run -it -v `pwd`/examples:/home/manticore/examples manticore 
 docker rm (docker ps -a -q) # delete all containers
 docker images # view images
 ```
+
+## Building new images
+
+Docker Hub automatically detects changes on Github and builds new images. It builds two sets of images:
+
+* It builds the latest master branch to a docker tag named `master`
+* It builds the latest git tag that matches `/^[0-9.]+$/` (version number) to a docker tag named `latest`
+
+Users will get the `latest` tag when they run `docker pull trailofbits/manticore`
+
+> Ensure tag names _only_ contain the version with no other characters (e.g. v0.2.1) so the regex will match.
+
+Run this command from the project root if you want to build a new Docker container from the included Dockerfile:
+
+```
+docker build -t manticore . # from tree root, build container from Dockerfile
