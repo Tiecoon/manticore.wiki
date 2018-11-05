@@ -20,3 +20,7 @@ These analyses default to off because each detector will increase the number of 
 | --detect-externalcall | Reachable external call or ether leak to sender or arbitrary address |
 | --detect-env-instr | Use of potentially unsafe or manipulable instructions |
 | --detect-race-condition | Transaction race conditions (transaction order dependence) |
+
+## Writing a new detector
+
+The existing detectors are found in [detectors.py](https://github.com/trailofbits/manticore/blob/master/manticore/ethereum/detectors.py).
