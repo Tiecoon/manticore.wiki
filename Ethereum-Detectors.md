@@ -2,24 +2,25 @@ Manticore includes built-in "detectors" for certain properties of Ethereum smart
 
 ## List of Ethereum Detectors
 
-No detectors are run by default. Run Manticore with `--detect-all` to enable all detectors.
+All detectors are run by default. Run Manticore with `--exclude detector1,detector2` to exclude particular detectors. You can also exclude all of them by running `--exclude-all` or list them with `--list-detectors`.
 
-These analyses default to off because each detector will increase the number of solver queries conducted. Enabling all detectors can increase analysis time by 50% or more.
+Note that running with detectors increases analysis time (even by 50% or more).
 
-| Detector      | Description |
-| ------------- |-------------|
-| --detect-overflow | Integer overflows |
-| --detect-invalid | INVALID instructions |
-| --detect-uninitialized-memory | Use of uninitialized memory |
-| --detect-uninitialized-storage | Use of uninitialized storage |
-| --detect-reentrancy | Re-entrancy |
-| --detect-reentrancy-advanced | Re-entrancy (best used by API, not CLI) |
-| --detect-unused-retval | Unused internal transaction return value |
-| --detect-delegatecall | Problematic use of DELEGATECALL |
-| --detect-selfdestruct | Reachable SELFDESTRUCT instructions |
-| --detect-externalcall | Reachable external call or ether leak to sender or arbitrary address |
-| --detect-env-instr | Use of potentially unsafe or manipulable instructions |
-| --detect-race-condition | Transaction race conditions (transaction order dependence) |
+| Detector      | What it detects |
+| ------------- |-----------------|
+|      delegatecall     |             Problematic uses of DELEGATECALL | 
+|        overflow       |                          Integer overflows |
+|       reentrancy      |                            Reentrancy bug |
+|     reentrancy-adv    |                  Reentrancy bug (different method) |
+|       env-instr       |          Use of potentially unsafe/manipulable instructions |
+|     ext-call-leak     | Reachable external call or ether leak to sender or arbitrary address |
+|        suicidal       |                 Reachable selfdestruct instructions |
+|  uninitialized-memory |                      Uninitialized memory usage |
+| uninitialized-storage |                     Uninitialized storage usage |
+|        invalid        |                 Enable INVALID instruction detection |
+|     unused-return     |              Unused internal transaction return values |
+
+
 
 ## Writing a new detector
 
