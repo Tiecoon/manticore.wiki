@@ -18,7 +18,7 @@ To release manticore
     - Delete or manage what is in the dist/ folder so you do not accidentally upload anything else
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
 
-** Uploading to pypi is not reversible please try it out on test.pypi.org first **
+**Uploading to pypi is not reversible please try it out on test.pypi.org first**
 
 7a. Push to test pypi and test it
     - `twine  upload --repository-url https://test.pypi.org/legacy/ dist/*`
@@ -33,7 +33,7 @@ To release manticore
     - `python setup.py install`
     - Check everything looks good
 
-* Uploading to pypi is not reversible please try it out on test.pypi.org first **
+**Uploading to pypi is not reversible please try it out on test.pypi.org first**
 
 8. Push to pypi
     - `twine upload dist/*`
