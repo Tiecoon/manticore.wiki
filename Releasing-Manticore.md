@@ -1,6 +1,6 @@
-### To release manticore
+### To release Manticore
 
-1. **Merge a PR bumping the version number** in setup.py and updating the CHANGELOG.md with the version being released. Conventional commit message is "Manticore x.y.z". 
+1. **Merge a PR bumping the version number** in setup.py and update the CHANGELOG.md with the version being released. Conventional commit message is "Manticore x.y.z". 
     - In the changelog don't forget to **update the number in the "unreleased" line** and check the date is correct.
 
 2. Based on external contribution activity in this last release, send Suzanne external contributors, emails, and links to their prs/contributions, indicating their size (small, medium, large).
