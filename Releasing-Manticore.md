@@ -23,8 +23,8 @@ To release manticore
 7a. Push to test pypi and test it
     - `twine  upload --repository-url https://test.pypi.org/legacy/ dist/*`
     - Check you see the correct version at https://test.pypi.org/project/manticore
-    - Install it from test pypi (ideally on a fresh box):
-        - `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple manticore`
+    - **Install it from test pypi (ideally on a fresh box):**
+        - **`pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple manticore`**
 
 7b. Optional. If no access to test pypi. Do a fresh install in a virtualenv.
     - `virtualenv --python=python3.7 temp`
