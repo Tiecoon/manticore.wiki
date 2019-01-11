@@ -1,4 +1,4 @@
-To release manticore
+### To release manticore
 
 1. **Merge a PR bumping the version number** in setup.py and updating the CHANGELOG.md with the version being released. Conventional commit message is "Manticore x.y.z". 
     - In the changelog don't forget to **update the number in the "unreleased" line** and check the date is correct.
@@ -18,28 +18,26 @@ To release manticore
     - Delete or manage what is in the dist/ folder so you do not accidentally upload anything else
     - `python setup.py sdist`  # this creates the distribution file in dist/ folder
 
-**Uploading to pypi is not reversible please try it out on test.pypi.org first**
+### **Uploading to PyPi: note that it is not reversible, so please try it out on test.pypi.org first**
 
-7a. Push to test pypi and test it
+7. Push to test pypi and test it
     - `twine  upload --repository-url https://test.pypi.org/legacy/ dist/*`
     - Check you see the correct version at https://test.pypi.org/project/manticore
     - **Install it from test pypi (ideally on a fresh box):**
         - **`pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple manticore`**
 
-7b. Optional. If no access to test pypi. Do a fresh install in a virtualenv.
+8. [Optional] If no access to test pypi. Do a fresh install in a virtualenv.
     - `virtualenv --python=python3.7 temp`
     - `source temp/bin/activate`
     - Untar the distro file you are about to upload
     - `python setup.py install`
     - Check everything looks good
 
-**Uploading to pypi is not reversible please try it out on test.pypi.org first**
-
-8. Push to pypi
+9. **[NOT REVERSIBLE!]** Push to PyPi
     - `twine upload dist/*`
-9. Update the github releases page https://github.com/trailofbits/manticore/releases
-10. Confirm that readthedocs documentation was generated correctly https://manticore.readthedocs.io/en/latest/
-11. Determine date for next release
+10. Update the github releases page https://github.com/trailofbits/manticore/releases
+11. Confirm that readthedocs documentation was generated correctly https://manticore.readthedocs.io/en/latest/
+12. Determine date for next release
 
 ## Tips
 
