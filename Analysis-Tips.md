@@ -42,6 +42,10 @@ def patch_printf(state):
 
 The `state.abandon()` API is really useful for making an analysis run faster. If you know that you aren't interested in certain code paths, hook on them, and simply just call `state.abandon()`.
 
+### Jumping to interesting function we want to analyse
+
+If you want to analyse just one function, it is possible to do so by jumping to it whenever all things are initialised and setting the state values corresponding to the function arguments (e.g. registers).
+
 ### Adding temporary constraints
 
 Manticore supports adding temporary constraints that would otherwise overconstrain the state to aid in solving. For example (from `state.solve_buffer`)
