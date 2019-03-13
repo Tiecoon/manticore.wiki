@@ -50,15 +50,21 @@ first input.
 
 Recall from Getting Throwing Path that the value returned by the last transaction can be accessed through:
 
-        `state.platform.transactions[-1].return_data`
+```python
+state.platform.transactions[-1].return_data
+```
 
 Recall from Adding Constraints, `return_data` needs to be concatened:
 
-        `last_return = Operators.CONCAT(256, *last_return)`
+```python
+python last_return = Operators.CONCAT(256, *last_return)
+```
 
 Recall from Adding Constraints, to add a constraint `a > b` on two unsigned integers use:
 
-        `state.constrain(Operators.UGT(a, b))`
+```python
+python state.constrain(Operators.UGT(a, b))
+```
 
 ## Solution
 
