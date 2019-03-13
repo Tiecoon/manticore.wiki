@@ -1,7 +1,7 @@
 Welcome to the manticore wiki!
 
 ## Documentation
-
+* [Tutorial](Tutorial)
 * [HTML API docs](https://manticore.readthedocs.io/en/latest/)
 * [Join #manticore on our Slack](https://empireslacking.herokuapp.com)
 
