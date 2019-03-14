@@ -13,7 +13,7 @@ All the paths given in this tutorial are relative to `/home/ethsec/workshops/Aut
 
 We will now improve [the previous example](https://github.com/trailofbits/manticore/wiki/Tutorial:-Running-under-Manticore#summary-running-under-manticore) and generate specific inputs for the paths raising an exception in ​`f()`​. The target is still the following smart contract (*[examples/example.sol](https://github.com/trailofbits/publications/blob/master/workshops/Automated%20Smart%20Contracts%20Audit%20-%20TruffleCon%202018/manticore/examples/example.sol)*):
 
-```
+```Solidity
 pragma solidity >=0.4.24 <0.6.0;
 contract Simple {
     function f(uint a) payable public{
