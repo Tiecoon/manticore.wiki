@@ -15,7 +15,7 @@ All the paths given in this page are relative to `/home/ethsec/workshops/Automat
 
 We will test the following contract *[exercises/overflow.sol](https://github.com/trailofbits/publications/blob/master/workshops/Automated%20Smart%20Contracts%20Audit%20-%20TruffleCon%202018/manticore/exercises/overflow.sol)*:
 
-```
+```Solidity
 pragma solidity >=0.4.24 <0.6.0;
 
 contract Overflow {
@@ -50,20 +50,20 @@ first input.
 
 Recall from Getting Throwing Path that the value returned by the last transaction can be accessed through:
 
-```python
+```python3
 state.platform.transactions[-1].return_data
 ```
 
 Recall from Adding Constraints, `return_data` needs to be concatened:
 
-```python
-python last_return = Operators.CONCAT(256, *last_return)
+```python3
+last_return = Operators.CONCAT(256, *last_return)
 ```
 
 Recall from Adding Constraints, to add a constraint `a > b` on two unsigned integers use:
 
-```python
-python state.constrain(Operators.UGT(a, b))
+```python3
+state.constrain(Operators.UGT(a, b))
 ```
 
 ## Solution
