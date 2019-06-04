@@ -77,7 +77,7 @@ Your `$PATH` can be set up incorrectly. Try running manticore via `python -m man
 
 It might be that you installed manticore with `sudo` (e.g. instead of in a Python virtual environment) and so you don't have permission to run the manticore script.
 
-If you are running our docker image, it might be that you overwritten `/home/manticore` path (e.g. by `-v some_dir_on_host:/home/manticore`) which contains the manticore script in `~/.local` directory.
+If you are running our docker image, it might be that you overwrote the `/home/manticore` path (e.g. by `-v some_dir_on_host:/home/manticore`) which contains the manticore script in `~/.local` directory.
 
 A deeper fix involves adding the correct directory to your `PATH` environment variable. On Linux you can find manticore script by using `locate`:
 ```

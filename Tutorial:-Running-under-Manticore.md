@@ -87,7 +87,7 @@ m = ManticoreEVM()
 Now we can create a non-contract account. To create a account use [m.create_account](https://manticore.readthedocs.io/en/latest/api.html#manticore.ethereum.ManticoreEVM.create_account):
 
 ```python3
-user_account ​=​ m​.create_account​(balance​=1000​)
+user_account = m.create_account(balance=1000)
 ```
 
 To deploy a solidity contract use [m.solidity_create_contract](https://manticore.readthedocs.io/en/latest/api.html#manticore.ethereum.ManticoreEVM.solidity_create_contract):
@@ -129,20 +129,20 @@ m.transaction(caller=user_account,
               value=symbolic_value)
 ```
 
-If the data is symbolic, Manticore will explore all the functions of the contract during the transaction execution. It will be helpful to see the​ Fallback Function ​explanation in the ​[Hands on the Ethernaut CTF](https://blog.trailofbits.com/2017/11/06/hands-on-the-ethernaut-ctf/)​ article for understanding how the function selection works.
+If the data is symbolic, Manticore will explore all the functions of the contract during the transaction execution. It will be helpful to see the Fallback Function explanation in the [Hands on the Ethernaut CTF](https://blog.trailofbits.com/2017/11/06/hands-on-the-ethernaut-ctf/) article for understanding how the function selection works.
 
-Manticore also allows the user to execute only one specific function. For example, to execute f(uint var)​ with a symbolic value, from​ user_account​, and with 0 ether, run the following:
+Manticore also allows the user to execute only one specific function. For example, to execute f(uint var) with a symbolic value, from user_account, and with 0 ether, run the following:
 
 ```python3
 symbolic_var = m.make_symbolic_value()
 contract_account.f(symbolic_var, caller=user_account, value=0)
 ```
 
-If ​ value​ of the transaction is not specified, it is 0 by default.
+If  value of the transaction is not specified, it is 0 by default.
 
 ### Workspace
 
-`m.workspace`​ is the directory used as output directory for all the files generated:
+`m.workspace` is the directory used as output directory for all the files generated:
 
 ```python3
 print("Results are in {}".format(m.workspace))
@@ -150,7 +150,7 @@ print("Results are in {}".format(m.workspace))
 
 ### Terminate the Exploration
 
-To stop the exploration you should use [m.finalize()​](https://manticore.readthedocs.io/en/latest/api.html#manticore.ethereum.ManticoreEVM.finalize). No further transactions should be sent once this method is called and Manticore generates test cases for each of the path explored.
+To stop the exploration you should use [m.finalize()](https://manticore.readthedocs.io/en/latest/api.html#manticore.ethereum.ManticoreEVM.finalize). No further transactions should be sent once this method is called and Manticore generates test cases for each of the path explored.
 
 
 ## Summary: Running under Manticore

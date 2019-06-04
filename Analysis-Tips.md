@@ -7,14 +7,14 @@ We recommend following the guidelines below to ensure Manticore tests achieve th
 ## Smart Contract Analysis
 
 * Certain CLI flags can help improve performance a lot:
-  * `--txlimit`: put hard limit on symbolic transactions if you know you don't need more than a certain amount.
-  * `--avoid-constants`
+  * `--txlimit`: put hard limit on symbolic transactions if you know you don't need more than a certain amount
+  * `--avoid-constants`: ignore functions marked as constant as they claim they wont effect the contract state
   * `--limit-loops`: extremely useful if the contract reassigns an array length
-  * `--txnoether`
+  * `--txnoether`: ignore gas calculations during contract execution
   * Only enable detectors when you need them. Each detector adds some performance overhead.
-* Use m.all_states or m.running_states to check for properties on running states. Some tests use m.terminated_states, which will not iterate over the running states. As a result, the tests will not cover all the paths.
+* Use m.all_states or m.busy_states to check for properties on running states. Some tests use m.terminated_states, which will not iterate over the running states. As a result, the tests will not cover all the paths.
 * Verify the existence of running states before checking any of their properties. Tests may incorrectly assume that there are running states available and pass if they find none.
-* Use [FilterFunction](https://github.com/trailofbits/manticore/blob/master/manticore/ethereum/__init__.py#L53) to restrict the functions to explore during the symbolic execution of transactions. FilterFunction will constrain input based on function metadata, and can include or avoid functions selected by the specified criteria.
+* Use [FilterFunction](https://github.com/trailofbits/manticore/blob/master/manticore/ethereum/plugins.py#L11) to restrict the functions to explore during the symbolic execution of transactions. FilterFunction will constrain input based on function metadata, and can include or avoid functions selected by the specified criteria.
 * Keep track of solver timeouts, since they could indicate missing paths to be explored. If the solver times out during a property check, it is not possible to verify that the property is never violated. Manticore defaults to consider solver timeouts UNSAT, and this is configurable via [config.py](https://github.com/trailofbits/manticore/blob/master/manticore/core/smtlib/solver.py#L109).
 * Verify properties using different callers in the required transactions. In Manticore, the caller of an Ethereum transaction is always concrete, so it is essential to verify that properties hold regardless of the caller used.
 * Check the length of state.input_symbols. Checking state.input_symbols length will help catch incorrect assumptions on its elements.

@@ -32,11 +32,11 @@ contract Overflow {
 
 Exercise corresponds to automatically find a vulnerability with a Manticore script. Once the vulnerability is found, Manticore can be applied to a fixed version of the contract, to demonstrate that the bug is effectively fixed.
 
-Use Manticore to find if an overflow is possible in ​`Overflow.​add`​. Propose a fix of the contract, and test your fix using your Manticore script.
+Use Manticore to find if an overflow is possible in `Overflow.add`. Propose a fix of the contract, and test your fix using your Manticore script.
 
 ## Proposed scenario
 
-The solution will be based on the ​proposed scenario, but other solutions are possible.
+The solution will be based on the proposed scenario, but other solutions are possible.
 
 Proposed scenario:
 - Generate one user account
@@ -72,25 +72,30 @@ This solution can be found in ```/exercises/overflow_solution.py``` or click [he
 
 ```python3
 from manticore.ethereum import ManticoreEVM
-from manticore.core.smtlib import Operators, solver
+from manticore.core.smtlib import Operators
+from manticore.core.smtlib.solver import Z3Solver
 
-m = ManticoreEVM() # initiate the blockchain
-with open('overflow.sol') as f:
+solver = Z3Solver.instance()
+
+m = ManticoreEVM()  # initiate the blockchain
+with open("overflow.sol") as f:
     source_code = f.read()
 
 # Generate the accounts
 user_account = m.create_account(balance=1000)
-contract_account = m.solidity_create_contract(source_code, owner=user_account, balance=0)
+contract_account = m.solidity_create_contract(
+    source_code, owner=user_account, balance=0
+)
 
-#First add won't overflow uint256 representation
+# First add won't overflow uint256 representation
 value_0 = m.make_symbolic_value()
 contract_account.add(value_0, caller=user_account)
-#Potential overflow
+# Potential overflow
 value_1 = m.make_symbolic_value()
 contract_account.add(value_1, caller=user_account)
 contract_account.sellerBalance(caller=user_account)
 
-for state in m.running_states:
+for state in m.ready_states:
     # Check if input0 > sellerBalance
 
     # last_return is the data returned
@@ -102,5 +107,5 @@ for state in m.running_states:
 
     if solver.check(state.constraints):
         print("Overflow found! see {}".format(m.workspace))
-        m.generate_testcase(state, 'OverflowFound')
+        m.generate_testcase(state, "OverflowFound")
 ```
