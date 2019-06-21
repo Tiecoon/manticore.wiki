@@ -1,4 +1,7 @@
 - [Home](https://github.com/trailofbits/manticore/wiki)
+- [Getting Started Native](https://github.com/trailofbits/manticore/wiki/Getting-Started-Native)
+- [Getting Started Evm](https://github.com/trailofbits/manticore/wiki/Getting-Started-EVM)
+- [Plugins](https://github.com/trailofbits/manticore/wiki/Plugins)
 - [Tutorial](https://github.com/trailofbits/manticore/wiki/Tutorial)
     - [Running under Manticore](https://github.com/trailofbits/manticore/wiki/Tutorial:-Running-under-Manticore)
     - [How to get throwing path](https://github.com/trailofbits/manticore/wiki/Tutorial:-Getting-Throwing-Path)
