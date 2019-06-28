@@ -1,15 +1,15 @@
 # The basics
 
-To initialize manticore on an ELF, do the following:
+The following is the simplest possibel Manticore script to analyze a native binary:
 
 ```Python
 from manticore.native import Manticore
 
 m = Manticore("./path_to_binary")
+
+m.run()
 ```
 [`Platforms`](https://manticore.readthedocs.io/en/latest/native.html#platforms)
-
-To start manticore once you have it setup run `m.run()`.
 
 The basic operations you can perform on a manticore.native.manticore.Manticore object are as follows
 
